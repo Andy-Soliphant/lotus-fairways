@@ -73,5 +73,12 @@
 
 <script src="/components/footer.js?v=2"></script>
 <script src="/js/main.js"></script>
+<!-- Registers the page-enquiry form (built by components/footer.js) with Netlify. Not shown. -->
+<form name="page-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" hidden>
+  <input type="hidden" name="form-name" value="page-enquiry">
+  <input name="source-page"><input name="enquiry-topic"><input name="page-title"><input name="bot-field">
+  <input name="name"><input type="email" name="email"><input type="tel" name="phone"><input name="travel-dates">
+  <select name="party-size"><option>Just me</option></select><textarea name="message"></textarea>
+</form>
 </body>
 </html>
